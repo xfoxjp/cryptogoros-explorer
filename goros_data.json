@@ -18474,5 +18474,77 @@
         "value": "Egg"
       }
     ]
+  },
+  "1969": {
+    "name": "CryptoGoro #Day1969",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/7c116831a148b77ced1c498c2b02d7/517c116831a148b77ced1c498c2b02d7.gif",
+    "attributes": [
+      {
+        "trait_type": "RACE",
+        "value": "Egg"
+      }
+    ]
+  },
+  "1970": {
+    "name": "CryptoGoro #Day1970",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/4493d45a2bedccc9542ee3751ae97b/294493d45a2bedccc9542ee3751ae97b.png",
+    "attributes": [
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      }
+    ]
+  },
+  "1971": {
+    "name": "CryptoGoro #Day1971",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/9195ce1cb7d13172ef6b7e218fddc8/049195ce1cb7d13172ef6b7e218fddc8.png",
+    "attributes": [
+      {
+        "trait_type": "RACE",
+        "value": "Kensaku"
+      },
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      }
+    ]
+  },
+  "1972": {
+    "name": "CryptoGoro #Day1972",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/a1c09aa03d06acb473ebe030ce9bad/56a1c09aa03d06acb473ebe030ce9bad.gif",
+    "attributes": [
+      {
+        "trait_type": "RACE",
+        "value": "Piiman"
+      },
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      }
+    ]
+  },
+  "1973": {
+    "name": "CryptoGoro #Day1973",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/1db298339bf540e6e5d672612050dc/971db298339bf540e6e5d672612050dc.png",
+    "attributes": [
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      }
+    ]
+  },
+  "1974": {
+    "name": "CryptoGoro #Day1974",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/6aa5d17410098b323c8902cc26d8b5/f56aa5d17410098b323c8902cc26d8b5.gif",
+    "attributes": [
+      {
+        "trait_type": "JOB",
+        "value": "Master Of Kazumasa Oda"
+      },
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      }
+    ]
   }
 }
