@@ -18546,5 +18546,15 @@
         "value": "Nihon"
       }
     ]
+  },
+  "1975": {
+    "name": "CryptoGoro #Day1975",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/54975e1f7cdf10b9179b62a694486f/f754975e1f7cdf10b9179b62a694486f.gif",
+    "attributes": [
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      }
+    ]
   }
 }
