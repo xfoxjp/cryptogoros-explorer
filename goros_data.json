@@ -18556,5 +18556,81 @@
         "value": "Nihon"
       }
     ]
+  },
+  "1976": {
+    "name": "CryptoGoro #Day1976",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/42aa393a645f39125d21a3ddcd84a0/6e42aa393a645f39125d21a3ddcd84a0.png",
+    "attributes": [
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      }
+    ]
+  },
+  "1977": {
+    "name": "CryptoGoro #Day1977",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/1d8cd98f00b204e9800998ecf8427e/d41d8cd98f00b204e9800998ecf8427e.gif",
+    "attributes": [
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      }
+    ]
+  },
+  "1978": {
+    "name": "CryptoGoro #Day1978",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/7c74b75e923e92a2fc30f324a75d20/327c74b75e923e92a2fc30f324a75d20.png",
+    "attributes": [
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      }
+    ]
+  },
+  "1979": {
+    "name": "CryptoGoro #Day1979",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/7ea221afe87f68be7f66b55ea79e5d/337ea221afe87f68be7f66b55ea79e5d.gif",
+    "attributes": [
+      {
+        "trait_type": "RACE",
+        "value": "GOD"
+      },
+      {
+        "trait_type": "EYEWEAR",
+        "value": "3D"
+      },
+      {
+        "trait_type": "COMPANION",
+        "value": "CACTUS"
+      },
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      }
+    ]
+  },
+  "1980": {
+    "name": "CryptoGoro #Day1980",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/075736da1be5dee2d3bb37cb2d16d3/7a075736da1be5dee2d3bb37cb2d16d3.png",
+    "attributes": [
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      }
+    ]
+  },
+  "1981": {
+    "name": "CryptoGoro #Day1981",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/b2de03769edbcf5fab8df4846bb97c/1bb2de03769edbcf5fab8df4846bb97c.png",
+    "attributes": [
+      {
+        "trait_type": "JOB",
+        "value": "Investor"
+      },
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      }
+    ]
   }
 }
