@@ -18632,5 +18632,27 @@
         "value": "Nihon"
       }
     ]
+  },
+  "1982": {
+    "name": "CryptoGoro #Day1982",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/b5303a72d3dba53262c77913ed23ef/15b5303a72d3dba53262c77913ed23ef.gif",
+    "attributes": [
+      {
+        "trait_type": "VITAL",
+        "value": "Already Dead"
+      },
+      {
+        "trait_type": "RARITY",
+        "value": "World Heritage"
+      },
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      },
+      {
+        "trait_type": "POPULARITY",
+        "value": "Very Famous"
+      }
+    ]
   }
 }
