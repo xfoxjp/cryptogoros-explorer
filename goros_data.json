@@ -18654,5 +18654,81 @@
         "value": "Very Famous"
       }
     ]
+  },
+  "1983": {
+    "name": "CryptoGoro #Day1983",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/d68ca9ca2757d7e22691dc20ba9f01/f4d68ca9ca2757d7e22691dc20ba9f01.png",
+    "attributes": [
+      {
+        "trait_type": "RACE",
+        "value": "Drew"
+      },
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      }
+    ]
+  },
+  "1984": {
+    "name": "CryptoGoro #Day1984",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/c848a527adc347a001d8098259257f/f1c848a527adc347a001d8098259257f.png",
+    "attributes": [
+      {
+        "trait_type": "FLOWER",
+        "value": "Rose"
+      },
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      }
+    ]
+  },
+  "1985": {
+    "name": "CryptoGoro #Day1985",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/9cd77a135abf9e4620d2e994f3c9e6/6b9cd77a135abf9e4620d2e994f3c9e6.png",
+    "attributes": [
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      }
+    ]
+  },
+  "1986": {
+    "name": "CryptoGoro #Day1986",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/a0b76f679eed55fbd004f2c2cd20aa/f2a0b76f679eed55fbd004f2c2cd20aa.gif",
+    "attributes": [
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      }
+    ]
+  },
+  "1987": {
+    "name": "CryptoGoro #Day1987",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/4858d407fe284d50aee3ec06556ba0/994858d407fe284d50aee3ec06556ba0.gif",
+    "attributes": [
+      {
+        "trait_type": "RACE",
+        "value": "Kyoko"
+      },
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      }
+    ]
+  },
+  "1988": {
+    "name": "CryptoGoro #Day1988",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/463aa8fa3048a4fceaf635de486e58/c0463aa8fa3048a4fceaf635de486e58.png",
+    "attributes": [
+      {
+        "trait_type": "JOB",
+        "value": "Ninja"
+      },
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Nihon"
+      }
+    ]
   }
 }
