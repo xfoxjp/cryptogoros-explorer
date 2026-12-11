@@ -18730,5 +18730,15 @@
         "value": "Nihon"
       }
     ]
+  },
+  "1989": {
+    "name": "CryptoGoro #Day1989",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/85e46a63094796b33d8b220b0b013c/3b85e46a63094796b33d8b220b0b013c.png",
+    "attributes": [
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Vine Land"
+      }
+    ]
   }
 }
