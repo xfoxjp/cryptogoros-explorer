@@ -18798,5 +18798,29 @@
         "value": "Daydream Land"
       }
     ]
+  },
+  "1995": {
+    "name": "CryptoGoro #Day1995",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/b1b171ca9e8c6cc61d760657dc2a58/3bb1b171ca9e8c6cc61d760657dc2a58.png",
+    "attributes": [
+      {
+        "trait_type": "HEADGEAR",
+        "value": "Crow"
+      },
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Fuck Land"
+      }
+    ]
+  },
+  "1996": {
+    "name": "CryptoGoro #Day1996",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/9108eeaa73b6e75c0b1a971c3a44ef/109108eeaa73b6e75c0b1a971c3a44ef.gif",
+    "attributes": [
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Land of Rage"
+      }
+    ]
   }
 }
