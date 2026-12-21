@@ -18740,5 +18740,130 @@
         "value": "Vine Land"
       }
     ]
+  },
+  "1990": {
+    "name": "CryptoGoro #Day1990",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/e5c91bad4589576c0427847085755f/88e5c91bad4589576c0427847085755f.gif",
+    "attributes": [
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Bad Land"
+      }
+    ]
+  },
+  "1991": {
+    "name": "CryptoGoro #Day1991",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/c1998ba0fc3eeb3822a15d3397fd5f/34c1998ba0fc3eeb3822a15d3397fd5f.png",
+    "attributes": [
+      {
+        "trait_type": "RACE",
+        "value": "Saint"
+      },
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Not a Land"
+      }
+    ]
+  },
+  "1992": {
+    "name": "CryptoGoro #Day1992",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/60fa78582ae6f5dc3bdf7504d1e9b8/e160fa78582ae6f5dc3bdf7504d1e9b8.gif",
+    "attributes": [
+      {
+        "trait_type": "RACE",
+        "value": "Demon"
+      },
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Land of Violence"
+      }
+    ]
+  },
+  "1993": {
+    "name": "CryptoGoro #Day1993",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/3dc68ef3a10203afebad34a1ec052e/803dc68ef3a10203afebad34a1ec052e.png",
+    "attributes": [
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Lawson"
+      }
+    ]
+  },
+  "1994": {
+    "name": "CryptoGoro #Day1994",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/5334f0ef3831408827d6bbb517ac07/305334f0ef3831408827d6bbb517ac07.gif",
+    "attributes": [
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Daydream Land"
+      }
+    ]
+  },
+  "1995": {
+    "name": "CryptoGoro #Day1995",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/b1b171ca9e8c6cc61d760657dc2a58/3bb1b171ca9e8c6cc61d760657dc2a58.png",
+    "attributes": [
+      {
+        "trait_type": "HEADGEAR",
+        "value": "Crow"
+      },
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Fuck Land"
+      }
+    ]
+  },
+  "1996": {
+    "name": "CryptoGoro #Day1996",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/9108eeaa73b6e75c0b1a971c3a44ef/109108eeaa73b6e75c0b1a971c3a44ef.gif",
+    "attributes": [
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Land of Rage"
+      }
+    ]
+  },
+  "1997": {
+    "name": "CryptoGoro #Day1997",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/e53c9f1fc8ee8708b7279297b58d99/4ae53c9f1fc8ee8708b7279297b58d99.gif",
+    "attributes": [
+      {
+        "trait_type": "HEADGEAR",
+        "value": "Alien"
+      },
+      {
+        "trait_type": "BACKGROUND",
+        "value": "Black Sea"
+      }
+    ]
+  },
+  "1998": {
+    "name": "CryptoGoro #Day1998",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/e7fe57fcd3d491bc2ffd2f49687da9/5fe7fe57fcd3d491bc2ffd2f49687da9.png",
+    "attributes": [
+      {
+        "trait_type": "RACE",
+        "value": "Aoyama San"
+      },
+      {
+        "trait_type": "BACKGROUND",
+        "value": "A city"
+      }
+    ]
+  },
+  "1999": {
+    "name": "CryptoGoro #Day1999",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/dfb587ac029cd84cc27090a8689f06/9edfb587ac029cd84cc27090a8689f06.png",
+    "attributes": [
+      {
+        "trait_type": "BACKGROUND",
+        "value": "GENESIS"
+      }
+    ]
+  },
+  "2000": {
+    "name": "CryptoGoro #Day2000",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/81b59c2cea29d768efd2992c450a86/bc81b59c2cea29d768efd2992c450a86.png",
+    "attributes": []
   }
 }
