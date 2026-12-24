@@ -18865,5 +18865,30 @@
     "name": "CryptoGoro #Day2000",
     "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/81b59c2cea29d768efd2992c450a86/bc81b59c2cea29d768efd2992c450a86.png",
     "attributes": []
+  },
+  "2001": {
+    "name": "CryptoGoro #Day2001",
+    "image": "https://raw2.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/afbbc88237925a9161e4a20e4b90fb/28afbbc88237925a9161e4a20e4b90fb.mp4",
+    "attributes": [
+      {
+        "trait_type": "RACE",
+        "value": "Hikki"
+      }
+    ]
+  },
+  "2002": {
+    "name": "CryptoGoro #Day2002",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/c1f3ed8e076b0adef681a6752c2f07/83c1f3ed8e076b0adef681a6752c2f07.png",
+    "attributes": [
+      {
+        "trait_type": "RACE",
+        "value": "GORONEM"
+      }
+    ]
+  },
+  "2003": {
+    "name": "CryptoGoro #Day2003",
+    "image": "https://raw2.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/d0cbb24a26fc216e65625c05c0ab4e/25d0cbb24a26fc216e65625c05c0ab4e.mp4",
+    "attributes": []
   }
 }
