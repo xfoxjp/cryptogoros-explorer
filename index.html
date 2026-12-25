@@ -42,7 +42,7 @@
     <h1>CryptoGoros</h1>
     <div class="search-box">
         <button id="prevBtn" class="btn-base btn-nav">◀</button>
-        <input type="number" id="tokenId" value="1" min="1" max="2000">
+        <input type="number" id="tokenId" value="1" min="1">
         <button id="nextBtn" class="btn-base btn-nav">▶</button>
         <button id="fetchBtn" class="btn-base btn-main">表示</button>
     </div>
@@ -70,15 +70,25 @@ const STAKING_ADDR = "0xa0333635ba418ceb9fcc4ac3f2f39aa492f4d0f7";
 let currentRequestId = 0;
 const VIDEO_IDS = [757, 1660, 1640, 1635, 1626, 1620, 1646, 1079, 1374, 1806, 1845, 1863];
 
-// ローカルJSON用データベース
+// ローカルJSON用データベースと最大ID（JSON読み込み前の初期値）
 let gorosDatabase = {};
+let maxTokenId = 2000;
 
 // ページ読み込み時に goros_data.json を一括ロード
 fetch('./goros_data.json')
     .then(res => res.json())
     .then(data => {
         gorosDatabase = data;
-        console.log("goros_data.json ロード完了:", Object.keys(data).length, "件");
+
+        // JSONのキーから最大のIDを自動取得して入力欄のmaxにも反映
+        const ids = Object.keys(data).map(Number).filter(n => !isNaN(n));
+        if (ids.length > 0) {
+            maxTokenId = Math.max(...ids);
+            const input = document.getElementById('tokenId');
+            if (input) input.max = maxTokenId;
+        }
+
+        console.log("goros_data.json ロード完了:", ids.length, "件 (MAX ID:", maxTokenId, ")");
         // 初期表示 (Day 1)
         executeFetch(1);
     })
@@ -94,7 +104,7 @@ window.onload = function() {
 
     const trigger = (delta) => {
         let v = parseInt(input.value) + delta;
-        if (v >= 1 && v <= 2000) { input.value = v; executeFetch(v); }
+        if (v >= 1 && v <= maxTokenId) { input.value = v; executeFetch(v); }
     };
     document.getElementById('prevBtn').onclick = () => trigger(-1);
     document.getElementById('nextBtn').onclick = () => trigger(1);
@@ -102,7 +112,7 @@ window.onload = function() {
 };
 
 async function executeFetch(tid) {
-    if (isNaN(tid) || tid < 1 || tid > 2000) return;
+    if (isNaN(tid) || tid < 1 || tid > maxTokenId) return;
     const requestId = ++currentRequestId;
     const fetchBtn = document.getElementById('fetchBtn');
     const resultDiv = document.getElementById('result');
