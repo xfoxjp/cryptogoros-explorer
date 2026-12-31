@@ -18895,5 +18895,50 @@
     "name": "CryptoGoro #Day2004",
     "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/27ff259927b80f4e6af926e6be3154/bc27ff259927b80f4e6af926e6be3154.gif",
     "attributes": []
+  },
+  "2005": {
+    "name": "CryptoGoro #Day2005",
+    "image": "https://raw2.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/5c65c4703993ea52c66bdb741217b9/315c65c4703993ea52c66bdb741217b9.mp4",
+    "attributes": [
+      {
+        "trait_type": "RACE",
+        "value": "Cactus"
+      }
+    ]
+  },
+  "2006": {
+    "name": "CryptoGoro #Day2006",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/322a4eb19a2a8b4e98d92c9c695e0a/c5322a4eb19a2a8b4e98d92c9c695e0a.png",
+    "attributes": []
+  },
+  "2007": {
+    "name": "CryptoGoro #Day2007",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/eb5af9b982e7d6d75f164e43a14651/2ceb5af9b982e7d6d75f164e43a14651.png",
+    "attributes": [
+      {
+        "trait_type": "RACE",
+        "value": "Cactus"
+      }
+    ]
+  },
+  "2008": {
+    "name": "CryptoGoro #Day2008",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/425565c1e49081327b0fd8a6460928/b7425565c1e49081327b0fd8a6460928.png",
+    "attributes": []
+  },
+  "2009": {
+    "name": "CryptoGoro #Day2009",
+    "image": "https://i2c.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/18ab7b4d2554d34f3a392956461e7f/5518ab7b4d2554d34f3a392956461e7f.gif",
+    "attributes": []
+  },
+  "2010": {
+    "name": "CryptoGoro #Day2010",
+    "image": "https://raw2.seadn.io/polygon/0x6c621364993e5cd4c6468930d287ba76ef64f366/ace81f6a7c1d4058a0ae4df8c55571/caace81f6a7c1d4058a0ae4df8c55571.mp4",
+    "attributes": [
+      {
+        "trait_type": "COMPANION",
+        "value": "Crow"
+      }
+    ]
   }
 }
